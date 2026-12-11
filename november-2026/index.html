@@ -1,1 +1,445 @@
+<!DOCTYPE html>
 
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    TeamPulse | Monthly Performance
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+
+<body>
+
+
+<header class="app-header">
+
+  <div class="brand">
+
+    <div class="brand-icon">
+      TP
+    </div>
+
+    <div>
+
+      <h1>
+        TeamPulse
+      </h1>
+
+      <p>
+        Monthly Performance Dashboard
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <div class="month-display">
+
+    <span>
+      REPORTING PERIOD
+    </span>
+
+    <strong id="reportingPeriod">
+      —
+    </strong>
+
+  </div>
+
+</header>
+
+
+<main class="dashboard">
+
+
+  <!-- WELCOME -->
+
+  <section class="welcome-section">
+
+    <span class="eyebrow">
+      MONTHLY PERFORMANCE
+    </span>
+
+    <h2>
+      TeamPulse Overview
+    </h2>
+
+    <p>
+      Explore team performance and monthly highlights for
+      <span id="welcomeMonth">—</span>.
+    </p>
+
+  </section>
+
+
+  <!-- KPI SUMMARY -->
+
+  <section class="summary-grid">
+
+
+    <div class="summary-card">
+
+      <div class="card-icon">
+        📊
+      </div>
+
+      <div>
+
+        <span>
+          Total Output
+        </span>
+
+        <strong id="totalRecords">
+          —
+        </strong>
+
+        <small>
+          records completed
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="summary-card">
+
+      <div class="card-icon">
+        👥
+      </div>
+
+      <div>
+
+        <span>
+          Team Members
+        </span>
+
+        <strong id="employeeCount">
+          —
+        </strong>
+
+        <small>
+          active employees
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="summary-card">
+
+      <div class="card-icon">
+        ⚡
+      </div>
+
+      <div>
+
+        <span>
+          Avg. Efficiency
+        </span>
+
+        <strong id="averageEfficiency">
+          —
+        </strong>
+
+        <small>
+          team average
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <div class="summary-card">
+
+      <div class="card-icon">
+        ⭐
+      </div>
+
+      <div>
+
+        <span>
+          Avg. Quality
+        </span>
+
+        <strong id="averageQuality">
+          —
+        </strong>
+
+        <small>
+          team average
+        </small>
+
+      </div>
+
+    </div>
+
+
+  </section>
+
+
+  <!-- EXPLORE -->
+
+  <section class="explore-section">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        EXPLORE TEAMPULSE
+      </span>
+
+      <h2>
+        Detailed Insights
+      </h2>
+
+      <p>
+        Select a section to view its complete information.
+      </p>
+
+    </div>
+
+
+    <div class="navigation-grid">
+
+
+      <!-- PRODUCTIVITY -->
+
+      <a
+        href="productivity.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          📊
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            PRODUCTIVITY
+          </span>
+
+          <h3>
+            Monthly Output
+          </h3>
+
+          <p>
+            Article Addition,
+            Source Annotation and total output.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+      <!-- WEEKLY METRICS -->
+
+      <a
+        href="weekly.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          📈
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            WEEK METRICS
+          </span>
+
+          <h3>
+            Weekly Performance
+          </h3>
+
+          <p>
+            Weekly output and productivity trend.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+      <!-- TEAM PERFORMANCE -->
+
+      <a
+        href="performance.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          👥
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            TEAM PERFORMANCE
+          </span>
+
+          <h3>
+            Performance Leaderboard
+          </h3>
+
+          <p>
+            Employee efficiency,
+            quality and performance.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+      <!-- TEAM CONNECT -->
+
+      <a
+        href="team-connect.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          💬
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            TEAM CONNECT
+          </span>
+
+          <h3>
+            Knowledge Sharing
+          </h3>
+
+          <p>
+            Team learning and
+            knowledge-sharing activities.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+      <!-- OPERATIONAL -->
+
+      <a
+        href="operational.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          ⚙️
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            OPERATIONAL
+          </span>
+
+          <h3>
+            Operational Updates
+          </h3>
+
+          <p>
+            Projects, plans and
+            operational progress.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+      <!-- TEAM AWARD -->
+
+      <a
+        href="award.html"
+        class="navigation-card"
+      >
+
+        <div class="navigation-icon">
+          🏆
+        </div>
+
+        <div>
+
+          <span class="navigation-label">
+            RECOGNITION
+          </span>
+
+          <h3>
+            Team Award
+          </h3>
+
+          <p>
+            Monthly team recognition
+            and topper details.
+          </p>
+
+          <strong>
+            View details →
+          </strong>
+
+        </div>
+
+      </a>
+
+
+    </div>
+
+  </section>
+
+
+</main>
+
+
+<script src="data.js?v=2"></script>
+<script src="home.js"></script>
+
+
+</body>
+
+</html>
