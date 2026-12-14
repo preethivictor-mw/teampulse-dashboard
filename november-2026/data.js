@@ -132,7 +132,7 @@ const dashboardData = {
       action: "Project",
       area: "Meltwater Trend Analysis",
       description:
-        "Curated news-trends by volume and surge analysis is completed by the team.\nAn end-to-end report has been produced on the relevancy of trends in curated news.\nBase on the insights provided, the product team has worked on the exclusion list to improve the quality of trends.\nCurrently, the team is working to achieve minimal blindspot and higher alignment rate in the product."
+        "Curated news-trends by volume and surge analysis is completed by the team.\nAn end-to-end report has been produced on the relevancy of trends in curated news.\nBased on the insights provided, the product team has worked on the exclusion list to improve the quality of trends.\nCurrently, the team is working to achieve minimal blindspot and higher alignment rate in the product."
     }
 
   ],
